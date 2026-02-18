@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import "./styles/animations.css";
+@import "./styles/cursors.css";
+
+@layer base {
+  :root {
+    --color-primary: #f59e0b;
+    --color-secondary: #ef4444;
+    --color-success: #10b981;
+    --color-error: #ef4444;
+    --shadow-glow: 0 0 20px rgba(251, 191, 36, 0.3);
+  }
+
+  * {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900;
+    transition: background-color 0.3s ease;
+  }
+
+  /* Page transition wrapper */
+  .page-wrapper {
+    animation: fadeIn 0.5s ease-in;
+  }
+}
